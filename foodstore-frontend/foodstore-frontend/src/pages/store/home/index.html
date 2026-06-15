@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Food Store - Tienda</title><link rel="stylesheet" href="/src/style.css"></head>
+<body>
+<nav class="navbar">
+  <a href="/src/pages/store/home/index.html" class="navbar-brand">🍔 Food Store</a>
+  <div class="navbar-links">
+    <a href="/src/pages/store/home/index.html">Inicio</a>
+    <a href="/src/pages/client/orders/index.html">Mis Pedidos</a>
+    <a href="/src/pages/store/cart/index.html" class="cart-badge">🛒 Carrito<span id="cartCount" class="count" style="display:none">0</span></a>
+    <span id="userName" class="navbar-user"></span>
+    <button id="logoutBtn" class="btn-logout">Cerrar Sesión</button>
+  </div>
+</nav>
+<div class="store-layout">
+  <aside class="sidebar">
+    <h3>Categorías</h3><p style="font-size:.8rem;color:var(--text-light)">Filtra por categoría</p>
+    <ul id="catList"></ul>
+  </aside>
+  <main class="store-content">
+    <div class="store-toolbar">
+      <input type="text" id="search" placeholder="🔍 Buscar productos...">
+      <select id="sortBy"><option value="">Ordenar por</option><option value="az">Nombre A-Z</option><option value="za">Nombre Z-A</option><option value="priceAsc">Precio ↑</option><option value="priceDesc">Precio ↓</option></select>
+      <select id="filterCat"><option value="">Todos</option></select>
+    </div>
+    <h2 id="sectionTitle">Todos los Productos</h2>
+    <p id="prodCount" class="products-count"></p>
+    <div id="productGrid" class="product-grid"></div>
+  </main>
+</div>
+<script type="module" src="./home.ts"></script>
+</body></html>

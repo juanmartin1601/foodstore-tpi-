@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Food Store - Carrito</title><link rel="stylesheet" href="/src/style.css"></head>
+<body>
+<nav class="navbar">
+  <a href="/src/pages/store/home/index.html" class="navbar-brand">🍔 Food Store</a>
+  <div class="navbar-links">
+    <a href="/src/pages/store/home/index.html">Inicio</a>
+    <a href="/src/pages/client/orders/index.html">Mis Pedidos</a>
+    <a href="/src/pages/store/cart/index.html" class="cart-badge">🛒 Carrito<span id="cartCount" class="count" style="display:none">0</span></a>
+    <span id="userName" class="navbar-user"></span>
+    <button id="logoutBtn" class="btn-logout">Cerrar Sesión</button>
+  </div>
+</nav>
+<h2 style="padding:1.5rem 2rem .5rem">Mi Carrito</h2>
+<div id="cartContent" class="cart-layout"></div>
+<script type="module" src="./cart.ts"></script>
+</body></html>
